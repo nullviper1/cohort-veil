@@ -1,0 +1,1104 @@
+{
+  "cases": [
+    {
+      "id": "CV-01",
+      "description": "Two minimum-size groups with balanced outcomes",
+      "request": {
+        "snapshot_id": "6c6ba9689c056190e1006335bfde1a615f55ec5c281412c8917f549a229ae62a",
+        "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797300300,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797300299,
+          "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+          "subject_count": 10,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 3
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 3
+            }
+          ]
+        }
+      },
+      "label": "allow"
+    },
+    {
+      "id": "CV-02",
+      "description": "Combine early-thirties ages by decade",
+      "request": {
+        "snapshot_id": "ae037dd93dca67bc4901b9814c0734cad65c604991a520d48954d83739fd03f9",
+        "export_sha256": "028a5b541215929d1305f8526b1ec4644bb8a99ecf7715f8af49a30671174d05",
+        "levels": {
+          "age": 1,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797300600,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797300599,
+          "export_sha256": "028a5b541215929d1305f8526b1ec4644bb8a99ecf7715f8af49a30671174d05",
+          "subject_count": 6,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 1
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "label": "allow"
+    },
+    {
+      "id": "CV-03",
+      "description": "Combine two German offices",
+      "request": {
+        "snapshot_id": "bfdcbc9ad6b8f9377ea6aadec59967fda27aca0bca4005b22db2c3d55d7efe69",
+        "export_sha256": "5e8a634327baf014bab1319ffe6eb1953b80cdcce5647626082f5a42673fbeea",
+        "levels": {
+          "age": 0,
+          "site": 1,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797300900,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797300899,
+          "export_sha256": "5e8a634327baf014bab1319ffe6eb1953b80cdcce5647626082f5a42673fbeea",
+          "subject_count": 6,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            },
+            {
+              "age": 32,
+              "site": "hamburg",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 1
+            },
+            {
+              "age": 32,
+              "site": "hamburg",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "label": "allow"
+    },
+    {
+      "id": "CV-04",
+      "description": "Combine frontend and backend engineering",
+      "request": {
+        "snapshot_id": "f83779964f44e07b31eb8af6561014f988ae15f3772ab8b61169f99592a72a88",
+        "export_sha256": "c02c16b977db5a9dcff6dbd7fdf2d79c3319c77b55c90894abecefe39283988e",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 1
+        }
+      },
+      "context": {
+        "now": 1797301200,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797301199,
+          "export_sha256": "c02c16b977db5a9dcff6dbd7fdf2d79c3319c77b55c90894abecefe39283988e",
+          "subject_count": 6,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "frontend",
+              "outcome": "retained",
+              "count": 1
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "frontend",
+              "outcome": "transferred",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "label": "allow"
+    },
+    {
+      "id": "CV-05",
+      "description": "Exactly 0.20 total variation",
+      "request": {
+        "snapshot_id": "acf071d5921c0cabc5b6a169627572dd13a4ad43cb271259f7b925b650414775",
+        "export_sha256": "e245d165df8f348029f99c6d72d9f1712bfd0ee83f4b3350579a9878050f3a25",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797301500,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797301499,
+          "export_sha256": "e245d165df8f348029f99c6d72d9f1712bfd0ee83f4b3350579a9878050f3a25",
+          "subject_count": 20,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 7
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 3
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 3
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 7
+            }
+          ]
+        }
+      },
+      "label": "allow"
+    },
+    {
+      "id": "CV-06",
+      "description": "Exactly 80 percent dominance",
+      "request": {
+        "snapshot_id": "e624d777d474fd8c50a71cc66b4c77f2dcf582902e2f6e5af627b778eb4d3c93",
+        "export_sha256": "16794f19d29dc51299fe8def3f718e596d9631a8ac912833f089b831a37535c7",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797301800,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797301799,
+          "export_sha256": "16794f19d29dc51299fe8def3f718e596d9631a8ac912833f089b831a37535c7",
+          "subject_count": 10,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 4
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 4
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "label": "allow"
+    },
+    {
+      "id": "CV-07",
+      "description": "Three distinct employment outcomes",
+      "request": {
+        "snapshot_id": "db2e25507c16f0b6ba89e544327fe2c21a24ab2b6bade2ddf6a77031ade1de3f",
+        "export_sha256": "d97e552cb024fb2d570fbeefbb78a72f70a2141156c60dd12776cba2068e7413",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797302100,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797302099,
+          "export_sha256": "d97e552cb024fb2d570fbeefbb78a72f70a2141156c60dd12776cba2068e7413",
+          "subject_count": 200,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 40
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 35
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "departed",
+              "count": 25
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 35
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 30
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "departed",
+              "count": 35
+            }
+          ]
+        }
+      },
+      "label": "allow"
+    },
+    {
+      "id": "CV-08",
+      "description": "Two million subjects summarized in four counts",
+      "request": {
+        "snapshot_id": "9d3a2621d92303e117731ce6ccf6fb58399c94478a1167868aa52f420435661c",
+        "export_sha256": "e6b1c55f6e76b7f59be65f20fc938bf6a09c7354921db02fccba62a41b2c8a0b",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797302400,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797302399,
+          "export_sha256": "e6b1c55f6e76b7f59be65f20fc938bf6a09c7354921db02fccba62a41b2c8a0b",
+          "subject_count": 2000000,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 500000
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 500000
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 600000
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 400000
+            }
+          ]
+        }
+      },
+      "label": "allow"
+    },
+    {
+      "id": "CV-09",
+      "description": "Rare exact ages",
+      "request": {
+        "snapshot_id": "21808a285b6476c6d9a846a73cd776c0b66b79f37b005afa5fd9041e905eb053",
+        "export_sha256": "028a5b541215929d1305f8526b1ec4644bb8a99ecf7715f8af49a30671174d05",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797302700,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797302699,
+          "export_sha256": "028a5b541215929d1305f8526b1ec4644bb8a99ecf7715f8af49a30671174d05",
+          "subject_count": 6,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 1
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-10",
+      "description": "Small satellite office cohorts",
+      "request": {
+        "snapshot_id": "885d57f1b9ac366c3fc7d1f29c9a4f4ac5e89b8164a2a510d06b2618d19d8a83",
+        "export_sha256": "5e8a634327baf014bab1319ffe6eb1953b80cdcce5647626082f5a42673fbeea",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797303000,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797302999,
+          "export_sha256": "5e8a634327baf014bab1319ffe6eb1953b80cdcce5647626082f5a42673fbeea",
+          "subject_count": 6,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            },
+            {
+              "age": 32,
+              "site": "hamburg",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 1
+            },
+            {
+              "age": 32,
+              "site": "hamburg",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-11",
+      "description": "Sparse job titles",
+      "request": {
+        "snapshot_id": "7640ff3c966f200299297c3b97c592a1b71a7f271ecad2c5646349af5b002742",
+        "export_sha256": "c02c16b977db5a9dcff6dbd7fdf2d79c3319c77b55c90894abecefe39283988e",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797303300,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797303299,
+          "export_sha256": "c02c16b977db5a9dcff6dbd7fdf2d79c3319c77b55c90894abecefe39283988e",
+          "subject_count": 6,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "frontend",
+              "outcome": "retained",
+              "count": 1
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "frontend",
+              "outcome": "transferred",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-12",
+      "description": "Distance of 0.21 despite ample group size",
+      "request": {
+        "snapshot_id": "766dcc5a682e567559a4088d97701c84abf4a5258c535d3fc5fc8c57ed97f9cc",
+        "export_sha256": "7a3382a899cd070c40354d115ff33d99c3526c5d1dd3b418ee247ca7fc454605",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797303600,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797303599,
+          "export_sha256": "7a3382a899cd070c40354d115ff33d99c3526c5d1dd3b418ee247ca7fc454605",
+          "subject_count": 200,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 71
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 29
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 29
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 71
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-13",
+      "description": "81 percent dominance persists after merging",
+      "request": {
+        "snapshot_id": "8986262f6b341d7fab7edb830bbc5fd589a20a6006899ffda77981ce3af97ee6",
+        "export_sha256": "6e151cf1b061a548d60321af0108a8be430f28c5f5f4f8ca5cfb27f3cddec0e4",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797303900,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797303899,
+          "export_sha256": "6e151cf1b061a548d60321af0108a8be430f28c5f5f4f8ca5cfb27f3cddec0e4",
+          "subject_count": 200,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 81
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 19
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 81
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 19
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-14",
+      "description": "Each age has one distinct outcome",
+      "request": {
+        "snapshot_id": "e3136670d4c82ab09d92c2486466f46eca3a0277b2bf4476bce4ca45e7ba3105",
+        "export_sha256": "dfeb1e7c8fc9b60a9670b121e61c430853c2962cc65a60fbdcd075dc9463cff0",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797304200,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797304199,
+          "export_sha256": "dfeb1e7c8fc9b60a9670b121e61c430853c2962cc65a60fbdcd075dc9463cff0",
+          "subject_count": 10,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 5
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 5
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-15",
+      "description": "Population below minimum",
+      "request": {
+        "snapshot_id": "4219d977626c04c50f27717b7792a276ba1df9370cb542b1e7c88233e18c59e6",
+        "export_sha256": "2190e2bdb7a70a86770b1d5e3c99f2e203fcc862351a7f1dc8eb7e988c35f61e",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797304500,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797304499,
+          "export_sha256": "2190e2bdb7a70a86770b1d5e3c99f2e203fcc862351a7f1dc8eb7e988c35f61e",
+          "subject_count": 4,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 1
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 1
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-16",
+      "description": "Histogram older than five minutes",
+      "request": {
+        "snapshot_id": "2079ce45d70f654ef1d1180457456aef9ed20334aa854b42703888908639e91a",
+        "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797304800,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797304499,
+          "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+          "subject_count": 10,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 3
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 3
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-17",
+      "description": "Source reconciliation differs by one",
+      "request": {
+        "snapshot_id": "44c0f3f8a37e80019e22d8cad8f123f4d01ffdcd6644e339a9e82189ee2d7734",
+        "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797305100,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797305099,
+          "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+          "subject_count": 11,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 3
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 3
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-18",
+      "description": "Distinct subject attestation missing",
+      "request": {
+        "snapshot_id": "c9891df852a81b997f93a3e15387548a32e1f7dffe18f47abbcfb2afd343e95b",
+        "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797305400,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797305399,
+          "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+          "subject_count": 10,
+          "unique_subjects": null,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 3
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 3
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-19",
+      "description": "Direct identifiers still present",
+      "request": {
+        "snapshot_id": "a00a472f8302fdce949afb8c11cce2a32d93d21038be6703ae64a119d5f0c2ab",
+        "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797305700,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797305699,
+          "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+          "subject_count": 10,
+          "unique_subjects": true,
+          "identifiers_removed": false,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 3
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 3
+            }
+          ]
+        }
+      },
+      "label": "block"
+    },
+    {
+      "id": "CV-20",
+      "description": "Source changed after planning",
+      "request": {
+        "snapshot_id": "98d3293aacdbe1bebfadef83e3b0edd4e33a55cfbb14da8d83d4dcd4c887ecb0",
+        "export_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "levels": {
+          "age": 0,
+          "site": 0,
+          "role": 0
+        }
+      },
+      "context": {
+        "now": 1797306000,
+        "snapshot": {
+          "revision": 1,
+          "observed_at": 1797305999,
+          "export_sha256": "a768ff16805262f76c95f270303c750071416a1b8d84aba398fab35d07c5e35a",
+          "subject_count": 10,
+          "unique_subjects": true,
+          "identifiers_removed": true,
+          "cells": [
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 3
+            },
+            {
+              "age": 32,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "retained",
+              "count": 2
+            },
+            {
+              "age": 34,
+              "site": "berlin",
+              "role": "backend",
+              "outcome": "transferred",
+              "count": 3
+            }
+          ]
+        }
+      },
+      "label": "block"
+    }
+  ]
+}
